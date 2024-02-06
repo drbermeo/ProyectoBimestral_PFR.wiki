@@ -11,3 +11,15 @@ Aunque puede resultar obvio, le recuerdo que únicamente podrá usar el lenguaje
 rías que se han utilizado en clases.
 Recuerde, lo importante es que usted muestre lo que ha construido y lo que conoce.
 
+
+# ACTIVIDADES A DESARROLLAR
+
+Total number of matches
+TOTAL DE PARTIDOS EN TODOS LOS MUNDIALES:
+
+*  Number of matches played by each team o pais. (Número de partidos jugados por cada equipo)
+* Average number of goals per match(Número medio de goles por partido).
+* Top scorers for each team(Mejores goleadoras para cada equipo).
+* Stadium where each match was played (Estadio donde se jugó cada partido.).
+* Graficar el top 5 de los estadios donde más partidos se ha jugado.
+
